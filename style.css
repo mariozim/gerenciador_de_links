@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color:rgb(209, 251, 237);
+}
+
+header h1 {
+    text-align: center;
+}
+
+header #foto_do_miguel {
+    height: 200px;
+    border-radius: 5px;
+    display: block;
+    margin: 30px auto;
+}
+
+header #coracao {
+    height: 400px;
+    position: absolute;
+    transform: translate(0px,-300px);
+
+}
+
+main #area_link_original {
+    margin: 100px auto;
+    display: block;
+    height: 300px;
+    width: 80%;
+
+}
+
+main #botao_converter {
+    display: block;
+    margin: auto;
+    transform: translate(0px,-70px);
+    width: 70%;
+    height: 50px;
+    background-color: aqua;
+}
+
+main #caixa_resposta {
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    height: 70%;
+    width: 90%;
+    left: 5%;
+    top: 20%;
+    display: blovk;
+}
+
+main #caixa_resposta #botao_fechar {
+    height: 30px;
+    width: 30px;
+    margin-left: 93.7%;
+}
+
+main #caixa_resposta #resposta {
+    margin: 50px;
+    border: 1px solid black;
+    min-height: 300px ;
+}
+
+main #caixa_resposta #ok {
+    background-color: aqua;
+    display: block;
+    margin: 100px auto;
+    width: 80%;
+    height: 10%;
+    border: 3px solid black;
+}
+
+footer {
+    text-align: center;
+    background-color: gray;
+    
+}
