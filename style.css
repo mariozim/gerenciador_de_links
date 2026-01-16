@@ -52,7 +52,7 @@ main #caixa_resposta {
     width: 90%;
     left: 5%;
     top: 20%;
-    display: blovk;
+    display: none;
 }
 
 main #caixa_resposta #botao_fechar {
